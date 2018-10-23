@@ -22,3 +22,4 @@ Charts and Top 10 are available on View/Statistics, where you can see statistics
 <img src="https://github.com/Sasa993/Agent-Tool/blob/master/final_app/screenshots/Screenshot_4.png" width = 100% height = 100% />
 <img src="https://github.com/Sasa993/Agent-Tool/blob/master/final_app/screenshots/Screenshot_5.png" width = 100% height = 100% />
 <img src="https://github.com/Sasa993/Agent-Tool/blob/master/final_app/screenshots/Screenshot_6.png" width = 100% height = 100% />
+<img src="https://github.com/Sasa993/Agent-Tool/blob/master/final_app/screenshots/Screenshot_7.png" width = 100% height = 100% />
